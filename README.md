@@ -15,8 +15,7 @@
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white)
 ![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white)
 
-[🎥 Demo Video](https://youtu.be/3fcT0MJd3mg) • [📂 Repository](https://github.com/jayendra-877/QubitQuest)
-
+ 
 <img width="1440" height="900" alt="Screenshot 2026-09-26 at 1 16 53 PM" src="https://github.com/user-attachments/assets/85759ab2-350b-4838-aa94-d715357b574c" />
 
 
@@ -51,7 +50,7 @@ Quantum computing is a strategic priority under India's **National Quantum Missi
 
 ---
 
-## Our Solution
+##Solution
 
 **QubitQuest** is an AI-based, interactive and gamified quantum learning platform. It takes a student from learning basic quantum concepts to practically building, solving, debugging and experimenting with quantum circuits, all in one unified web platform.
 
