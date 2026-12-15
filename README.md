@@ -347,28 +347,7 @@ Visit the URL shown in your terminal (usually **http://localhost:5173**).
 
 ---
 
-## Team Q-Six
-
-| Name | Role |
-|---|---|
-| **Dhruv Chourey** (Team Lead) | Backend |
-| **Jayendra Vishwakarma** | Backend |
-| **Mahak Bansal** | Research & Backend |
-| **Shourya Malviya** | Design & Frontend |
-| **Ansh Zamde** | Research & Frontend |
-| **Krish Mishra** | Design & Frontend |
-
----
-
-## References
-
-- [IBM Quantum Computing](https://www.ibm.com/quantum)
-- [Qiskit](https://www.ibm.com/quantum/qiskit)
-- [Equanta](https://equanta-ai.com/)
-- [Project Demo Video](https://youtu.be/3fcT0MJd3mg)
-
----
-
+ 
 <div align="center">
 
 **Built with ❤️ by Team Q-Six for Smart India Hackathon 2026**
